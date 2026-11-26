@@ -6,64 +6,58 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1031</width>
-    <height>654</height>
+    <width>1097</width>
+    <height>600</height>
    </rect>
-  </property>
-  <property name="font">
-   <font>
-    <family>Source Code Pro Medium</family>
-    <italic>true</italic>
-   </font>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
   </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
   <property name="styleSheet">
    <string notr="true">QMainWindow{
-    background-color: #17191F;
+	background-color: #17191F;
 }</string>
   </property>
   <widget class="QWidget" name="centralwidget">
-   <widget class="QLabel" name="titulo">
+   <widget class="QLabel" name="label">
     <property name="geometry">
      <rect>
-      <x>310</x>
-      <y>90</y>
-      <width>381</width>
-      <height>71</height>
+      <x>350</x>
+      <y>100</y>
+      <width>411</width>
+      <height>61</height>
      </rect>
     </property>
     <property name="font">
      <font>
-      <family>Sans Serif</family>
-      <pointsize>36</pointsize>
-      <italic>false</italic>
-      <fontweight>ExtraLight</fontweight>
+      <pointsize>48</pointsize>
      </font>
     </property>
     <property name="styleSheet">
      <string notr="true">QLabel{
-    color: #E8E1D5;
+	color: #E8E1D5;
 }</string>
     </property>
     <property name="text">
-     <string>Hote Paradise </string>
+     <string>Hotel Paradise</string>
     </property>
    </widget>
    <widget class="QFrame" name="frame">
     <property name="geometry">
      <rect>
-      <x>200</x>
-      <y>200</y>
-      <width>611</width>
-      <height>181</height>
+      <x>330</x>
+      <y>230</y>
+      <width>441</width>
+      <height>191</height>
      </rect>
     </property>
     <property name="styleSheet">
      <string notr="true">QFrame{
-    background-color: #242832;
-    border-radius: 12px;
+	background-color: #242832;
+	border-radius: 12px;
 }</string>
     </property>
     <property name="frameShape">
@@ -72,13 +66,36 @@
     <property name="frameShadow">
      <enum>QFrame::Shadow::Raised</enum>
     </property>
-    <widget class="QLineEdit" name="login">
+    <widget class="QLabel" name="label_2">
      <property name="geometry">
       <rect>
-       <x>30</x>
-       <y>20</y>
-       <width>501</width>
-       <height>51</height>
+       <x>140</x>
+       <y>10</y>
+       <width>141</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel{
+	color: #D6B779;
+}</string>
+     </property>
+     <property name="text">
+      <string>Login do atendente:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="inputLogin">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>50</y>
+       <width>421</width>
+       <height>41</height>
       </rect>
      </property>
      <property name="styleSheet">
@@ -94,13 +111,13 @@
       <string>Digite seu login...</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="senha">
+    <widget class="QLineEdit" name="inputSenha">
      <property name="geometry">
       <rect>
-       <x>30</x>
+       <x>10</x>
        <y>100</y>
-       <width>401</width>
-       <height>51</height>
+       <width>421</width>
+       <height>41</height>
       </rect>
      </property>
      <property name="styleSheet">
@@ -113,15 +130,15 @@
 }</string>
      </property>
      <property name="placeholderText">
-      <string>Digite a sua senha</string>
+      <string>Digite sua senha...</string>
      </property>
     </widget>
-    <widget class="QPushButton" name="pushButton">
+    <widget class="QPushButton" name="botaoLogin">
      <property name="geometry">
       <rect>
-       <x>460</x>
-       <y>120</y>
-       <width>131</width>
+       <x>10</x>
+       <y>153</y>
+       <width>421</width>
        <height>31</height>
       </rect>
      </property>
@@ -145,16 +162,7 @@ QPushButton:hover {
     </widget>
    </widget>
   </widget>
-  <widget class="QMenuBar" name="menubar">
-   <property name="geometry">
-    <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>1031</width>
-     <height>19</height>
-    </rect>
-   </property>
-  </widget>
+  <widget class="QMenuBar" name="menubar"/>
   <widget class="QStatusBar" name="statusbar"/>
  </widget>
  <resources/>

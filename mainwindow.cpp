@@ -8,6 +8,7 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    connect(ui->botaoLogin, &QPushButton::clicked, this, &MainWindow::onBotaoLoginClicked);
 }
 
 MainWindow::~MainWindow()
@@ -15,10 +16,10 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
-void MainWindow::on_pushButton_clicked()
+void MainWindow::onBotaoLoginClicked()
 {
-    string id_atendente = ui->login->text().toStdString(); //recupera o conteudo inserido no inputLogin
-    string senha = ui->senha->text().toStdString(); //recupera o conteudo inserido no inputSenha
+    string id_atendente = ui->inputLogin->text().toStdString(); //recupera o conteudo inserido no inputLogin
+    string senha = ui->inputSenha->text().toStdString(); //recupera o conteudo inserido no inputSenha
 
     Reserva tempReserva = Reserva("", "", "", "", 1, id_atendente, senha, 0 , "", "", 0);
 

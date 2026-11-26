@@ -6,37 +6,120 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1287</width>
-    <height>687</height>
+    <width>800</width>
+    <height>600</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>Dialog</string>
   </property>
-  <widget class="QPushButton" name="pushButton">
+  <property name="styleSheet">
+   <string notr="true">QMainWindow{
+    background-color: #17191F;
+}</string>
+  </property>
+  <widget class="QLabel" name="label">
    <property name="geometry">
     <rect>
-     <x>480</x>
-     <y>250</y>
-     <width>191</width>
-     <height>22</height>
+     <x>180</x>
+     <y>100</y>
+     <width>441</width>
+     <height>81</height>
     </rect>
    </property>
+   <property name="font">
+    <font>
+     <pointsize>48</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel{
+    color: #E8E1D5;
+}</string>
+   </property>
    <property name="text">
-    <string>Fazer reservas</string>
+    <string>Painel Principal</string>
    </property>
   </widget>
-  <widget class="QPushButton" name="pushButton_2">
+  <widget class="QPushButton" name="sair">
    <property name="geometry">
     <rect>
-     <x>492</x>
-     <y>330</y>
-     <width>171</width>
-     <height>22</height>
+     <x>860</x>
+     <y>490</y>
+     <width>121</width>
+     <height>51</height>
     </rect>
    </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: transparent;
+    color: #D6B779;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+QPushButton:hover {
+    color: #E8E1D5;
+}</string>
+   </property>
    <property name="text">
-    <string>Ver Recervas</string>
+    <string>SAIR →</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="verificaReserva">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>370</y>
+     <width>191</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #B99A61;
+    color: #17191F;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #D6B779;
+}</string>
+   </property>
+   <property name="text">
+    <string>Verificar Reserva</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="fazReserva">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>260</y>
+     <width>191</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #B99A61;
+    color: #17191F;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #D6B779;
+}</string>
+   </property>
+   <property name="text">
+    <string>Fazer Reserva</string>
    </property>
   </widget>
  </widget>

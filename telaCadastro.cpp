@@ -18,25 +18,30 @@ telaCadastro::~telaCadastro()
 
 void telaCadastro::on_FazerReserva_clicked()
 {
+    string nome = ui->insereNome->text().toStdString();
+    string cpf = ui->insereCPF->text().toStdString();
 
-    string nome = ui->nome->text().toStdString();
-    string cpf = ui->cpf->text().toStdString();
-    bool tipoCliente = (ui->vip->text() == "0");
-    string localizacao = ui->localidade->text().toStdString();
-    string tipo_quarto = ui->quarto->text().toStdString();
-    int num_diaria = ui->qtd_dias->text().toInt();
-    string data = ui->data->text().toStdString();
-    string status = ui->status->text().toStdString();
+    if(cpf.length() != 11){
+        QMessageBox::warning(this, "cpf invalido", "deve ter 11 digitos");
+        return;
+    }
+
+    string localizacao = ui->localBox->currentText().toStdString();
+    string tipoQuarto = ui->tipoQuartoBox->currentText().toStdString();
+    int num_diaria = ui->qtdDiaria->value();
+    string data = ui->dataEntrada->date().toString("DD/MM/YYYY").toStdString();
+    string status = ui->pagamentoBox->currentText().toStdString();
+    bool tipoCliente = (ui->vip->text() == "1");
     int total = 0;
 
 
-    Reserva tempReserva = Reserva(localizacao, tipo_quarto, nome, cpf, tipoCliente, id_atendente, senha , num_diaria, data, status, total);
+    Reserva tempReserva = Reserva(localizacao, tipoQuarto, nome, cpf, tipoCliente, id_atendente, senha , num_diaria, data, status, total);
     Controle* controle = &Controle::getInstance();//chamando a funçao
     total = tempReserva.valor_hospedagem();
 
     controle->registroHospedagem(tempReserva);
 
-    ui->aviso->setText("Reserva feita!");
+    //ui->aviso->setText("Reserva feita!");
 }
 
 
@@ -45,4 +50,3 @@ void telaCadastro::on_pushButton_clicked()
     Controle* controle = &Controle::getInstance();//chamando a funçao
     controle->mostrarReservas();//salvando no arquivo
 }
-

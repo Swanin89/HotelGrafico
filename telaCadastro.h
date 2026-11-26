@@ -3,6 +3,9 @@
 
 #include "mainwindow.h"
 
+#include <qdialog.h>
+using namespace std;
+
 namespace Ui {
 class telaCadastro;
 }
