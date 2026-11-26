@@ -34,7 +34,7 @@ void MainWindow::on_pushButton_clicked()
 
     }
 
-    menu *novaJanela = new menu(this);
+    menu *novaJanela = new menu(id_atendente, senha, this);
 
     novaJanela->show();
 

@@ -2,11 +2,13 @@
 #include "ui_telaCadastro.h"
 #include "mainwindow.h"
 
-telaCadastro::telaCadastro(QWidget *parent)
+telaCadastro::telaCadastro(string id_atendente, string senha, QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::telaCadastro)
 {
     ui->setupUi(this);
+    this->id_atendente = id_atendente;
+    this->senha = senha;
 }
 
 telaCadastro::~telaCadastro()
@@ -17,7 +19,6 @@ telaCadastro::~telaCadastro()
 void telaCadastro::on_FazerReserva_clicked()
 {
 
-    string id_atendente, senha;
     string nome = ui->nome->text().toStdString();
     string cpf = ui->cpf->text().toStdString();
     bool tipoCliente = (ui->vip->text() == "0");

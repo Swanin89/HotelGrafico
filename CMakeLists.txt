@@ -49,7 +49,7 @@ set(PROJECT_SOURCES
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
 
-qt_add_executable(HotelPOO
+    qt_add_executable(HotelPOO
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
         menu.ui
@@ -58,7 +58,12 @@ qt_add_executable(HotelPOO
         telaCadastro.cpp
         telaCadastro.ui
         telaCadastro.h
-        .cpp/tabelaReservas.h .cpp/tabelaReservas.cpp .cpp/tabelaReservas.ui
+        tabelaReservas.h
+        tabelaReservas.cpp
+        tabelaReservas.ui
+        verificarPagamento.h
+        verificarPagamento.cpp
+        verificarPagamento.ui
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET HotelPOO APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

@@ -240,11 +240,10 @@ void Controle::excluirReserva(){
 
 }// excluirReserva
 
-void Controle::verificarPagamento(){
+void Controle::verificarPagamento(int numero){
     reservas.clear();
     LerARQ leitor;
     leitor.lerReservas(reservas);
-    int numero;
 
     // encontrando as reservas com pagamento pendente
     for(int i = 0; i < reservas.size(); i++){

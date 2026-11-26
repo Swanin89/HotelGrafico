@@ -1,6 +1,7 @@
 #include "tabelaReservas.h"
 #include "../.h/ui_tabelaReservas.h"
-#include "../.h/controle.h"
+#include ".h/controle.h"
+#include "verificarPagamento.h"
 
 TabelaReservas::TabelaReservas(QWidget *parent)
     : QDialog(parent)
@@ -71,3 +72,10 @@ void TabelaReservas::carregarReservas()
 
     ui->tableWidget->resizeColumnsToContents();
 }
+
+void TabelaReservas::on_pushButton_clicked()
+{
+    VerificarPagamento *pagamento = new VerificarPagamento(this);
+    pagamento->show();
+}
+

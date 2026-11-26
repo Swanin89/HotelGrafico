@@ -12,7 +12,7 @@ class telaCadastro : public QDialog
     Q_OBJECT
 
 public:
-    explicit telaCadastro(QWidget *parent = nullptr);
+    explicit telaCadastro(string id_atendente, string senha, QWidget *parent = nullptr);
     ~telaCadastro();
 
 private slots:
@@ -23,6 +23,8 @@ private slots:
 
 private:
     Ui::telaCadastro *ui;
+    string id_atendente;
+    string senha;
 };
 
 #endif // TELACADASTRO_H

@@ -34,7 +34,7 @@ class Controle{
         void SalvarReservas();
         void mostrarReservas();
         void excluirReserva();
-        void verificarPagamento();
+        void verificarPagamento(int numero);
         vector<Reserva> getReservas();
 };
 

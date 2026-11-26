@@ -14,7 +14,7 @@ class menu : public QDialog
     Q_OBJECT
 
 public:
-    explicit menu(QWidget *parent = nullptr);
+    explicit menu(string id_atendente, string senha ,QWidget *parent = nullptr);
     ~menu();
 
 private slots:
@@ -24,6 +24,8 @@ private slots:
 
 private:
     Ui::menu *ui;
+    string id_atendente;
+    string senha;
 };
 
 #endif

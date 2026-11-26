@@ -2,8 +2,8 @@
 #define TABELARESERVAS_H
 
 #include <QDialog>
-#include "../.h/controle.h"
-#include "../.h/reserva.h"
+#include ".h/controle.h"
+#include ".h/reserva.h"
 #include <QTableWidgetItem>
 #include <QString>
 
@@ -21,6 +21,9 @@ public:
     explicit TabelaReservas(QWidget *parent = nullptr);
     ~TabelaReservas();
     void carregarReservas();
+
+private slots:
+    void on_pushButton_clicked();
 
 private:
     Ui::TabelaReservas *ui;
