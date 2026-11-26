@@ -15,6 +15,9 @@ class VerificarPagamento : public QDialog
     Q_OBJECT
 
 public:
+    Controle* controle = &Controle::getInstance();//chamando a funçao
+    LerARQ leitor;
+
     explicit VerificarPagamento(QWidget *parent = nullptr);
     ~VerificarPagamento();
     void verificarPagamento();

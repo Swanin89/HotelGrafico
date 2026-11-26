@@ -20,9 +20,8 @@ TabelaReservas::~TabelaReservas()
 
 void TabelaReservas::carregarReservas()
 {
-    Controle* controle = &Controle::getInstance();//chamando a funçao
-
-    vector<Reserva> reservas = controle->getReservas();
+    vector<Reserva> reservas;
+    leitor.lerReservas(reservas);
 
     ui->tableWidget->setRowCount(reservas.size());
 

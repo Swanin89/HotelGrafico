@@ -33,6 +33,13 @@ void telaCadastro::on_FazerReserva_clicked()
     Reserva tempReserva = Reserva(localizacao, tipo_quarto, nome, cpf, tipoCliente, id_atendente, senha , num_diaria, data, status, total);
     Controle* controle = &Controle::getInstance();//chamando a funçao
     total = tempReserva.valor_hospedagem();
+    if(status == "1"){
+        status = "Confirmado";
+    }//if
+    else if(status == "0"){
+        status = "Pendente";
+    }//if
+
 
     controle->registroHospedagem(tempReserva);
 

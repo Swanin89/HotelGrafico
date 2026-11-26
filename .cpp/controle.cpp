@@ -128,7 +128,7 @@ void Controle::registroHospedagem(Reserva reserva){
 void Controle::SalvarReservas(){
 
         //abrindo o arquivo
-        ofstream arquivo("reservas.txt", ios::out);
+        ofstream arquivo("/home/samuel/HotelPOO/reservas.txt", ios::out);
 
         // Caso o arquivo nao abrir
         if(!arquivo.is_open()){
@@ -245,18 +245,9 @@ void Controle::verificarPagamento(int numero){
     LerARQ leitor;
     leitor.lerReservas(reservas);
 
-    // encontrando as reservas com pagamento pendente
-    for(int i = 0; i < reservas.size(); i++){
-        if(reservas[i].getStatus() == "Pendente"){
-            cout << endl <<"Cliente: " << reservas[i].getNome() << endl;
-            cout << "Valor Hospedagem: R$"<<reservas[i].getTotal() <<endl;
-            cout << "Status: " << reservas[i].getStatus() << endl;
-            cout << "Numero: " << i << endl<<endl;
-        }//if
-    }//for
-
-    cout<<"Qual o numero da reserva: ";
-    cin >>numero;
+    if(numero < 0 || numero >= reservas.size()){
+        return;
+    }
 
     reservas[numero].setStatus("Confirmado");
     SalvarReservas();

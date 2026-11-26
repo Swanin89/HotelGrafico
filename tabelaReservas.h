@@ -17,6 +17,7 @@ class TabelaReservas : public QDialog
 
 public:
     Controle* controle = &Controle::getInstance();//chamando a funçao
+    LerARQ leitor;
 
     explicit TabelaReservas(QWidget *parent = nullptr);
     ~TabelaReservas();

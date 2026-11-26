@@ -13,42 +13,42 @@
   <property name="windowTitle">
    <string>Dialog</string>
   </property>
-  <widget class="QTableWidget" name="tableWidget">
+  <widget class="QTableWidget" name="tabelaStatus">
    <property name="geometry">
     <rect>
-     <x>270</x>
-     <y>150</y>
-     <width>541</width>
+     <x>210</x>
+     <y>160</y>
+     <width>501</width>
      <height>192</height>
     </rect>
    </property>
-   <row>
+   <column>
     <property name="text">
      <string>Nome:</string>
     </property>
-   </row>
-   <row>
+   </column>
+   <column>
     <property name="text">
-     <string>cpf:</string>
+     <string>CPF</string>
     </property>
-   </row>
-   <row>
+   </column>
+   <column>
     <property name="text">
-     <string>Total:</string>
+     <string>Status</string>
     </property>
-   </row>
-   <row>
+   </column>
+   <column>
     <property name="text">
-     <string>Status:</string>
+     <string>Valor</string>
     </property>
-   </row>
-   <row>
+   </column>
+   <column>
     <property name="text">
      <string>Numero</string>
     </property>
-   </row>
+   </column>
   </widget>
-  <widget class="QLineEdit" name="lineEdit">
+  <widget class="QLineEdit" name="NumeroR">
    <property name="geometry">
     <rect>
      <x>270</x>
