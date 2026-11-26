@@ -1,0 +1,47 @@
+#include "telaCadastro.h"
+#include "ui_telaCadastro.h"
+#include "mainwindow.h"
+
+telaCadastro::telaCadastro(QWidget *parent)
+    : QDialog(parent)
+    , ui(new Ui::telaCadastro)
+{
+    ui->setupUi(this);
+}
+
+telaCadastro::~telaCadastro()
+{
+    delete ui;
+}
+
+void telaCadastro::on_FazerReserva_clicked()
+{
+
+    string id_atendente, senha;
+    string nome = ui->nome->text().toStdString();
+    string cpf = ui->cpf->text().toStdString();
+    bool tipoCliente = (ui->vip->text() == "0");
+    string localizacao = ui->localidade->text().toStdString();
+    string tipo_quarto = ui->quarto->text().toStdString();
+    int num_diaria = ui->qtd_dias->text().toInt();
+    string data = ui->data->text().toStdString();
+    string status = ui->status->text().toStdString();
+    int total = 0;
+
+
+    Reserva tempReserva = Reserva(localizacao, tipo_quarto, nome, cpf, tipoCliente, id_atendente, senha , num_diaria, data, status, total);
+    Controle* controle = &Controle::getInstance();//chamando a funçao
+    total = tempReserva.valor_hospedagem();
+
+    controle->registroHospedagem(tempReserva);
+
+    ui->aviso->setText("Reserva feita!");
+}
+
+
+void telaCadastro::on_pushButton_clicked()
+{
+    Controle* controle = &Controle::getInstance();//chamando a funçao
+    controle->mostrarReservas();//salvando no arquivo
+}
+

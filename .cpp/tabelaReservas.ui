@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TabelaReservas</class>
+ <widget class="QDialog" name="TabelaReservas">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>927</width>
+    <height>677</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>40</y>
+     <width>881</width>
+     <height>351</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>Funcionario</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Senha de acesso</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Nome do Cliente</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Cpf do Cliente</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Cliente VIP?</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Local do Hotel</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Tipo de quarto</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Data da entrada</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Num Dias</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Descontos</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Valor a ser pago</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Valor da entrada</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Status do Pagamento</string>
+    </property>
+   </column>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
