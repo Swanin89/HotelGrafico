@@ -17,7 +17,7 @@ void LerARQ::lerReservas(vector<Reserva> &reservas){
         getline(arquivo, nome, '.')&&
 
         getline(arquivo, texto, ':')&&
-        getline(arquivo, cpf, '.')&&
+        getline(arquivo, cpf, ',')&&
 
         getline(arquivo, texto, ':')&&
         getline(arquivo, tipo, '.')&&

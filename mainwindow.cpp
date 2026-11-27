@@ -1,5 +1,7 @@
 #include "mainwindow.h"
 #include "./ui_mainwindow.h"
+#include <QGuiApplication>
+#include <QScreen>
 
 #include "menu.h"
 
@@ -17,10 +19,10 @@ MainWindow::~MainWindow()
 
 void MainWindow::on_pushButton_clicked()
 {
-    string id_atendente = ui->login->text().toStdString(); //recupera o conteudo inserido no inputLogin
-    string senha = ui->senha->text().toStdString(); //recupera o conteudo inserido no inputSenha
+    string id_atendente = ui->login->text().toStdString();
+    string senha = ui->senha->text().toStdString();
 
-    Reserva tempReserva = Reserva("", "", "", "", 1, id_atendente, senha, 0 , "", "", 0);
+    Reserva tempReserva = Reserva("", "", "", "", 1, id_atendente, senha, 0, "", "", 0);
 
     if(tempReserva.CadastroAtendente(id_atendente, senha) != 1){
 
@@ -31,12 +33,12 @@ void MainWindow::on_pushButton_clicked()
             );
 
         return;
-
     }
 
-    menu *novaJanela = new menu(id_atendente, senha, this);
+    menu *novaJanela = new menu(id_atendente, senha, nullptr);
 
     novaJanela->show();
 
+    this->close();
 }
 

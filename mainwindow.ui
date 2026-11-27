@@ -77,7 +77,7 @@
       <rect>
        <x>30</x>
        <y>20</y>
-       <width>501</width>
+       <width>531</width>
        <height>51</height>
       </rect>
      </property>
@@ -112,6 +112,9 @@
     padding: 10px;
 }</string>
      </property>
+     <property name="echoMode">
+      <enum>QLineEdit::EchoMode::Password</enum>
+     </property>
      <property name="placeholderText">
       <string>Digite a sua senha</string>
      </property>
@@ -120,9 +123,9 @@
      <property name="geometry">
       <rect>
        <x>460</x>
-       <y>120</y>
+       <y>110</y>
        <width>131</width>
-       <height>31</height>
+       <height>41</height>
       </rect>
      </property>
      <property name="styleSheet">

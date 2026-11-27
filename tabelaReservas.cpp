@@ -2,27 +2,34 @@
 #include "../.h/ui_tabelaReservas.h"
 #include ".h/controle.h"
 #include "verificarPagamento.h"
+#include <QHeaderView>
+#include <QAbstractItemView>
+#include "menu.h"
 
-TabelaReservas::TabelaReservas(QWidget *parent)
+TabelaReservas::TabelaReservas(string id_atendente, string senha, QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::TabelaReservas)
+
 {
     ui->setupUi(this);
+    this->id_atendente = id_atendente;
+    this->senha = senha;
 
     carregarReservas();
+    controle->excluirReserva();
 
 }
 
 TabelaReservas::~TabelaReservas()
 {
     delete ui;
+
 }
 
 void TabelaReservas::carregarReservas()
 {
     vector<Reserva> reservas;
     leitor.lerReservas(reservas);
-
     ui->tableWidget->setRowCount(reservas.size());
 
     for(int i = 0; i < reservas.size(); i++)
@@ -74,7 +81,18 @@ void TabelaReservas::carregarReservas()
 
 void TabelaReservas::on_pushButton_clicked()
 {
-    VerificarPagamento *pagamento = new VerificarPagamento(this);
+    VerificarPagamento *pagamento = new VerificarPagamento(id_atendente, senha, nullptr);
     pagamento->show();
+    this->close();
+}
+
+
+void TabelaReservas::on_pushButton_2_clicked()
+{
+    menu *novaJanela = new menu(id_atendente, senha, nullptr);
+
+    novaJanela->show();
+
+    this->close();
 }
 

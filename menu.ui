@@ -13,31 +13,97 @@
   <property name="windowTitle">
    <string>Dialog</string>
   </property>
-  <widget class="QPushButton" name="pushButton">
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #17191F;
+}
+
+/* Tabela */
+QTableWidget {
+    background-color: #22252D;
+    alternate-background-color: #2B2F38;
+    color: #F2F2F2;
+    border: 1px solid #B99A61;
+    border-radius: 8px;
+    gridline-color: #45413A;
+    selection-background-color: #B99A61;
+    selection-color: #17191F;
+}
+
+/* Cabeçalho da tabela */
+QHeaderView::section {
+    background-color: #B99A61;
+    color: #17191F;
+    padding: 9px;
+    border: none;
+    font-weight: bold;
+}
+
+/* Botões */
+QPushButton {
+    background-color: #B99A61;
+    color: #17191F;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #D6B779;
+}
+
+QPushButton:pressed {
+    background-color: #947746;
+}
+
+/* Campos de texto */
+QLineEdit {
+    background-color: #252830;
+    color: white;
+    border: 1px solid #B99A61;
+    border-radius: 6px;
+    padding: 7px;
+    selection-background-color: #B99A61;
+}
+
+/* Textos */
+QLabel {
+    color: #E5D5B5;
+}</string>
+  </property>
+  <widget class="QWidget" name="">
    <property name="geometry">
     <rect>
-     <x>480</x>
-     <y>250</y>
-     <width>191</width>
-     <height>22</height>
+     <x>400</x>
+     <y>90</y>
+     <width>491</width>
+     <height>401</height>
     </rect>
    </property>
-   <property name="text">
-    <string>Fazer reservas</string>
-   </property>
-  </widget>
-  <widget class="QPushButton" name="pushButton_2">
-   <property name="geometry">
-    <rect>
-     <x>492</x>
-     <y>330</y>
-     <width>171</width>
-     <height>22</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>Ver Recervas</string>
-   </property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QPushButton" name="pushButton">
+      <property name="text">
+       <string>Fazer reservas</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="pushButton_2">
+      <property name="text">
+       <string>Ver Reservas</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="pushButton_3">
+      <property name="text">
+       <string>SAIR</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
   </widget>
  </widget>
  <resources/>

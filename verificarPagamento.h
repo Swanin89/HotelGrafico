@@ -18,15 +18,19 @@ public:
     Controle* controle = &Controle::getInstance();//chamando a funçao
     LerARQ leitor;
 
-    explicit VerificarPagamento(QWidget *parent = nullptr);
+    explicit VerificarPagamento(string id_atendente, string senha, QWidget *parent = nullptr);
     ~VerificarPagamento();
     void verificarPagamento();
 
 private slots:
     void on_pushButton_clicked();
 
+    void on_commandLinkButton_clicked();
+
 private:
     Ui::VerificarPagamento *ui;
+    string id_atendente;
+    string senha;
 };
 
 #endif // VERIFICARPAGAMENTO_H

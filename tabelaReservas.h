@@ -9,7 +9,9 @@
 
 namespace Ui {
 class TabelaReservas;
+
 }
+
 
 class TabelaReservas : public QDialog
 {
@@ -19,15 +21,19 @@ public:
     Controle* controle = &Controle::getInstance();//chamando a funçao
     LerARQ leitor;
 
-    explicit TabelaReservas(QWidget *parent = nullptr);
+    explicit TabelaReservas(string id_atendente, string senha, QWidget *parent = nullptr);
     ~TabelaReservas();
     void carregarReservas();
 
 private slots:
     void on_pushButton_clicked();
 
+    void on_pushButton_2_clicked();
+
 private:
     Ui::TabelaReservas *ui;
+    string id_atendente;
+    string senha;
 };
 
 #endif // TABELARESERVAS_H

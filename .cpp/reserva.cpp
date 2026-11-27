@@ -140,7 +140,7 @@ string Reserva::adicionarDias(string data, int dias){
 bool Reserva::verificarCidade(string localizacao){
     vector<string> cidades = {"Jericoacoara", "Canoa Quebrada", "Cumbuco"};
     
-    for(int i; i < 3; i++){
+    for(int i = 0; i < 3; i++){
         if(localizacao == cidades[i]){
             return 1;
         }//if

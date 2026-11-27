@@ -144,7 +144,7 @@ void Controle::SalvarReservas(){
             <<"Senha de acesso:"<<reservas[i].getSenha()<<"."<<endl
             <<endl<<"========== CLIENTE =========="<<endl
             <<"Nome do Cliente:"<<reservas[i].getNome()<<"."<<endl
-            <<"Cpf do Cliente:"<<reservas[i].getCpf()<<"."<<endl
+            <<"Cpf do Cliente:"<<reservas[i].getCpf()<<","<<endl
             <<"Cliente VIP?:"<<reservas[i].getTipo()<<"."<<endl
 
             <<endl<<"========== HOTEL =========="<<endl
