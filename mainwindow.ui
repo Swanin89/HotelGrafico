@@ -39,7 +39,7 @@
       <family>Sans Serif</family>
       <pointsize>36</pointsize>
       <italic>false</italic>
-      <bold>false</bold>
+      <fontweight>ExtraLight</fontweight>
      </font>
     </property>
     <property name="styleSheet">
