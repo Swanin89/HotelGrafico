@@ -3,18 +3,18 @@
 
 #include <QMainWindow>
 
-#include ".h/reserva.h"
-#include ".h/quarto.h"
-#include ".h/cliente.h"
 #include ".h/atendente.h"
+#include ".h/cliente.h"
 #include ".h/controle.h"
+#include ".h/quarto.h"
+#include ".h/reserva.h"
 
-#include <string>
-#include <QString>
-#include <QMessageBox>
-#include <QDialog>
 #include <QApplication>
+#include <QDialog>
+#include <QMessageBox>
 #include <QPushButton>
+#include <QString>
+#include <string>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {

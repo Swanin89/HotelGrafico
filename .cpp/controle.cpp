@@ -72,10 +72,6 @@ void Controle::registroHospedagem(Reserva reserva){
     // Criando o objeto Reserva com os dados informados
 
     // Verificando a disponibilidade do quarto
-    if(!verificaDisponibilidade(localizacao, tipo_quarto, data, num_diaria, status)){
-        throw invalid_argument(" Quarto indisponivel nessa data");
-    }//if
-
 
     // Adicionando a reserva ao vetor
     reservas.push_back(reserva);
@@ -128,7 +124,7 @@ void Controle::registroHospedagem(Reserva reserva){
 void Controle::SalvarReservas(){
 
         //abrindo o arquivo
-        ofstream arquivo("/home/samuel/HotelPOO/reservas.txt", ios::out);
+        ofstream arquivo("reservas.txt", ios::out);
 
         // Caso o arquivo nao abrir
         if(!arquivo.is_open()){

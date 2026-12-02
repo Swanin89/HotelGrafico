@@ -1,7 +1,7 @@
 #include "mainwindow.h"
-#include "./ui_mainwindow.h"
 #include <QGuiApplication>
 #include <QScreen>
+#include "./ui_mainwindow.h"
 
 #include "menu.h"
 
@@ -24,13 +24,8 @@ void MainWindow::on_pushButton_clicked()
 
     Reserva tempReserva = Reserva("", "", "", "", 1, id_atendente, senha, 0, "", "", 0);
 
-    if(tempReserva.CadastroAtendente(id_atendente, senha) != 1){
-
-        QMessageBox::warning(
-            this,
-            "Erro",
-            "Login inválido!"
-            );
+    if (tempReserva.CadastroAtendente(id_atendente, senha) != 1) {
+        QMessageBox::warning(this, "Erro", "Login inválido!");
 
         return;
     }
@@ -41,4 +36,3 @@ void MainWindow::on_pushButton_clicked()
 
     this->close();
 }
-

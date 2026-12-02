@@ -1,12 +1,12 @@
 #include "menu.h"
-#include "ui_menu.h"
 #include "mainwindow.h"
-#include "telaCadastro.h"
 #include "tabelaReservas.h"
+#include "telaCadastro.h"
+#include "ui_menu.h"
 
 #include <QGuiApplication>
-#include <QScreen>
 #include <QRect>
+#include <QScreen>
 
 menu::menu(string id_atendente, string senha, QWidget *parent)
     : QDialog(parent)
@@ -29,7 +29,6 @@ void menu::on_pushButton_clicked()
     this->close();
 }
 
-
 void menu::on_pushButton_2_clicked()
 {
     TabelaReservas *tabela = new TabelaReservas(id_atendente, senha, nullptr);
@@ -37,10 +36,7 @@ void menu::on_pushButton_2_clicked()
     this->close();
 }
 
-
 void menu::on_pushButton_3_clicked()
 {
     this->close();
-
 }
-

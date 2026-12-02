@@ -41,16 +41,16 @@ void telaCadastro::on_FazerReserva_clicked()
     // verificando se o cpf existe
     if(cpf.length() != 14){
         QMessageBox::warning(this, "CPF inválido",
-        "O CPF deve conter exatamente 11 dígitos.");
+                             "O CPF deve conter exatamente 11 dígitos.");
 
         ui->cpf->setFocus();
         return;
     }//if
 
-    // verificando se a quatudade de dias existe
+    // verificando se a quantidade de dias existe
     if(num_diaria <= 0){
         QMessageBox::warning(this, "Quatidade de dias inválido",
-        "Digite a quantidades de dias novamente.");
+                             "Digite a quantidades de dias novamente.");
 
         ui->cpf->setFocus();
         return;
@@ -59,7 +59,7 @@ void telaCadastro::on_FazerReserva_clicked()
     // verificando se a data existe
     if(data.substr(0,2) == "00" || data.substr(3,2) == "00"){
         QMessageBox::warning(this, "Data inválido",
-        "Digite uma data valida");
+                             "Digite uma data valida");
 
         ui->cpf->setFocus();
         return;
@@ -108,8 +108,8 @@ void telaCadastro::on_FazerReserva_clicked()
     }//if
 
     if(!controle->verificaDisponibilidade(localizacao, tipo_quarto, data, num_diaria, status)){
-        QMessageBox::warning(this, "Quarto indisponivel nessa data",
-                             "Escolha outra data.");
+        QMessageBox::warning(this, "Quarto indisponivel",
+                             "Quarto indisponivel nessa data");
 
         ui->LOCALBox->setFocus();
         return;
@@ -143,4 +143,3 @@ void telaCadastro::on_back_clicked()
     novaJanela->show();
     this->close();
 }
-

@@ -1,7 +1,7 @@
 #include "../.h/ler_ARQ.h"
 
 void LerARQ::lerReservas(vector<Reserva> &reservas){
-    ifstream arquivo("/home/samuel/HotelPOO/reservas.txt");
+    ifstream arquivo("reservas.txt");
 
     // Caso nao escontre o arquivo
 

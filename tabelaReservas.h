@@ -2,23 +2,22 @@
 #define TABELARESERVAS_H
 
 #include <QDialog>
+#include <QString>
+#include <QTableWidgetItem>
 #include ".h/controle.h"
 #include ".h/reserva.h"
-#include <QTableWidgetItem>
-#include <QString>
 
 namespace Ui {
 class TabelaReservas;
 
 }
 
-
 class TabelaReservas : public QDialog
 {
     Q_OBJECT
 
 public:
-    Controle* controle = &Controle::getInstance();//chamando a funçao
+    Controle *controle = &Controle::getInstance(); //chamando a funçao
     LerARQ leitor;
 
     explicit TabelaReservas(string id_atendente, string senha, QWidget *parent = nullptr);

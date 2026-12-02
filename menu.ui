@@ -72,7 +72,7 @@ QLabel {
     color: #E5D5B5;
 }</string>
   </property>
-  <widget class="QWidget" name="">
+  <widget class="QWidget" name="layoutWidget">
    <property name="geometry">
     <rect>
      <x>400</x>
